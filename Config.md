@@ -1,7 +1,8 @@
 # Configuration
 The Configuration of Melodex is through the TOML dataformat.  
-To override global configuration parameters, create a config.toml file located in your config directory:  
->Linux based, BSD: ~/.config/melodex/config.toml
+To override global configuration parameters, create a config.toml file located in your config directory: 
+
+**Linux based, BSD:** `~/.config/melodex/config.toml`
 
 ## Configuration Reference
 
