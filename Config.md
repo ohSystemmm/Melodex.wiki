@@ -1,7 +1,7 @@
 # Configuration
 The Configuration of Melodex is through the TOML dataformat.  
 To override global configuration parameters, create a config.toml file located in your config directory:  
->Linux based, Mac, BSD: ~/.config/melodex/config.toml
+>Linux based, BSD: ~/.config/melodex/config.toml
 
 ## Configuration Reference
 
@@ -26,3 +26,24 @@ To override global configuration parameters, create a config.toml file located i
 | border     | The Border Color     | string | "FFFFFF"  |
 | foreground | The Foreground Color | string | "#000000" |
 | background | The Background Color | string | "#000000" |
+
+## Example Configuration
+
+```config.toml
+[general]
+user = "johndoe"
+default_playlist = "/home/johndoe/Music"
+default_volume = "75%"
+
+[playlist]
+playlists = [
+  "/home/johndoe/Music",
+  "/home/johndoe/Soundtracks",
+  "/home/johndoe/Soundeffects"
+]
+
+[design]
+border = "#FFFFFF"
+foreground = "#AAAAAA"
+background = "#111111"
+```
