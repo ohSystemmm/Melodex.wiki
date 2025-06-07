@@ -30,17 +30,17 @@ To override global configuration parameters, create a config.toml file located i
 
 ## Example Configuration
 
-```config.toml
+```toml
 [general]
-user = "johndoe"
-default_playlist = "/home/johndoe/Music"
+user = "joedoe"
+default_playlist = "/home/joedoe/Music"
 default_volume = "75%"
 
 [playlist]
 playlists = [
-  "/home/johndoe/Music",
-  "/home/johndoe/Soundtracks",
-  "/home/johndoe/Soundeffects"
+  "/home/joedoe/Music1",
+  "/home/joedoe/Music2",
+  "/home/joedoe/Music3"
 ]
 
 [design]
